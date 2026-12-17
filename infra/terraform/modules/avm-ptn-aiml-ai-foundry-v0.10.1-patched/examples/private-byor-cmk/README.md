@@ -131,11 +131,11 @@ locals {
 }
 
 module "naming" {
-  source  = "Azure/naming/azurerm"
-  version = "0.4.2"
+  source  = "Azure/avm-utl-naming/azure"
+  version = "0.3.0"
 
   suffix        = [local.base_name]
-  unique-length = 5
+  unique_length = 5
 }
 
 resource "azurerm_resource_group" "this" {
@@ -793,9 +793,9 @@ Version: 0.10.2
 
 ### <a name="module_naming"></a> [naming](#module\_naming)
 
-Source: Azure/naming/azurerm
+Source: Azure/avm-utl-naming/azure
 
-Version: 0.4.2
+Version: 0.3.0
 
 ### <a name="module_regions"></a> [regions](#module\_regions)
 
